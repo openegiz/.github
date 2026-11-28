@@ -1,12 +1,10 @@
-## Hi there 👋
+# OpenEgiz Has Moved
 
-<!--
+Active development of **OpenEgiz** and **DigitalEgiz Lab** has moved to a new GitHub organization:
 
-**Here are some ideas to get you started:**
+- **Organization:** [github.com/openegiz-io](https://github.com/openegiz-io)
+- **Main repository (OpenEgiz v2):** [github.com/openegiz-io/openegiz](https://github.com/openegiz-io/openegiz)
+- **v1 archive:** [github.com/openegiz-io/openegiz-v1-archive](https://github.com/openegiz-io/openegiz-v1-archive)
+- **Websites:** [digitalegiz.kz](https://digitalegiz.kz) · [openegiz.kz](https://openegiz.kz)
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Please use [`openegiz-io/openegiz`](https://github.com/openegiz-io/openegiz) for current releases, documentation, issues, and contributions.
